@@ -1,0 +1,35 @@
+{
+  "name": "reachinbox-scheduler-backend",
+  "version": "1.0.0",
+  "description": "Email job scheduler backend for ReachInbox hiring assignment",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "reachinbox",
+    "scheduler",
+    "bullmq",
+    "express"
+  ],
+  "author": "Harsh",
+  "license": "ISC",
+  "dependencies": {
+    "@bull-board/api": "^5.14.0",
+    "@bull-board/express": "^5.14.0",
+    "bullmq": "^5.4.1",
+    "express": "^4.19.2",
+    "ioredis": "^5.3.2",
+    "mysql2": "^3.9.7",
+    "nodemailer": "^6.9.13"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.12.7",
+    "@types/nodemailer": "^6.4.14",
+    "tsx": "^4.7.2",
+    "typescript": "^5.4.5"
+  }
+}

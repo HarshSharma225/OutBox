@@ -1,0 +1,17 @@
+# Node dependencies
+node_modules/
+.next/
+dist/
+.bin/
+
+# Environment files
+.env
+.env.local
+
+# Persistent local fallback data
+backend/data/
+
+# OS and logs
+*.log
+.DS_Store
+Thumbs.db
